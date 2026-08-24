@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediCare Plus Hospital – Trusted Healthcare. Compassionate Care. Better Lives.</title>
+  <meta name="description" content="MediCare Plus Hospital offers world-class healthcare with experienced doctors, modern facilities, and 24/7 emergency care. Book an appointment today." />
+  <meta name="keywords" content="hospital, healthcare, doctors, appointment, cardiology, neurology, orthopedics, pediatrics, emergency care" />
+  <meta property="og:title" content="MediCare Plus Hospital – Trusted Healthcare" />
+  <meta property="og:description" content="Premium hospital with compassionate care and modern medical facilities." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===================== PRELOADER ===================== -->
+<div id="preloader" class="preloader" role="status" aria-label="Loading MediCare Plus">
+
+  <!-- Background particle dots -->
+  <div class="preloader-particles">
+    <span class="particle"></span>
+    <span class="particle"></span>
+    <span class="particle"></span>
+    <span class="particle"></span>
+    <span class="particle"></span>
+    <span class="particle"></span>
+  </div>
+
+  <!-- Center stage -->
+  <div class="preloader-center">
+
+    <!-- Outer ring pulse -->
+    <div class="preloader-ring ring-outer"></div>
+    <!-- Inner ring pulse (offset timing) -->
+    <div class="preloader-ring ring-inner"></div>
+
+    <!-- Logo box -->
+    <div class="preloader-logo-wrap">
+      <img
+        src="images/logo.png"
+        alt="MediCare Plus Hospital"
+        class="preloader-logo"
+        width="120"
+        height="120"
+      />
+    </div>
+
+    <!-- Hospital name -->
+    <div class="preloader-name">
+      <span class="prl-medicare">MediCare</span><span class="prl-plus">+</span>
+    </div>
+    <div class="preloader-tagline">Hospital &amp; Research Centre</div>
+
+    <!-- Heartbeat / EKG line -->
+    <div class="preloader-ekg" aria-hidden="true">
+      <svg viewBox="0 0 200 40" preserveAspectRatio="none">
+        <polyline class="ekg-line" points="0,20 30,20 40,5 50,35 60,20 80,20 90,10 100,30 110,20 140,20 150,2 160,38 170,20 200,20"/>
+      </svg>
+    </div>
+
+  </div>
+
+  <!-- Bottom progress bar -->
+  <div class="preloader-progress" aria-hidden="true">
+    <div class="preloader-bar"></div>
+  </div>
+
+</div>
+<!-- ===================== END PRELOADER ===================== -->
+
+<!-- ===================== HEADER ===================== -->
+<header class="header" id="header" role="banner">
+  <div class="header-top">
+    <div class="container header-top-inner">
+      <div class="header-emergency">
+        <span class="emergency-dot"></span>
+        <span>24/7 Emergency: <a href="tel:+911234567890" class="emergency-phone">+91 123 456 7890</a></span>
+      </div>
+      <div class="header-social">
+        <span>Mon–Sat: 8:00 AM – 8:00 PM &nbsp;|&nbsp; Sun: 9:00 AM – 2:00 PM</span>
+      </div>
+    </div>
+  </div>
+
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="#home" class="nav-logo" aria-label="MediCare Plus Home">
+        <img src="images/logo.png" alt="MediCare Plus Hospital Logo" class="logo-img" width="52" height="52" />
+        <div class="logo-text">
+          <span class="logo-name">MediCare<span class="logo-plus">+</span></span>
+          <span class="logo-tagline">Hospital &amp; Research Centre</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks" role="menubar">
+        <li role="none"><a href="#home" class="nav-link active" role="menuitem">Home</a></li>
+        <li class="dropdown" role="none">
+          <a href="#departments" class="nav-link dropdown-toggle" role="menuitem" aria-haspopup="true" aria-expanded="false" id="deptMenuBtn">
+            Departments <span class="chevron">&#8964;</span>
+          </a>
+          <div class="dropdown-menu" role="menu" aria-labelledby="deptMenuBtn">
+            <div class="dropdown-grid">
+              <a href="#departments" class="dropdown-item" role="menuitem"><span class="dept-icon">&#10084;&#65039;</span> Cardiology</a>
+              <a href="#departments" class="dropdown-item" role="menuitem"><span class="dept-icon">&#129504;</span> Neurology</a>
+              <a href="#departments" class="dropdown-item" role="menuitem"><span class="dept-icon">&#129460;</span> Orthopedics</a>
+              <a href="#departments" class="dropdown-item" role="menuitem"><span class="dept-icon">&#128118;</span> Pediatrics</a>
+              <a href="#departments" class="dropdown-item" role="menuitem"><span class="dept-icon">&#127807;</span> Dermatology</a>
+              <a href="#departments" class="dropdown-item" role="menuitem"><span class="dept-icon">&#129514;</span> General Medicine</a>
+              <a href="#departments" class="dropdown-item" role="menuitem"><span class="dept-icon">&#129340;</span> Gynecology</a>
+              <a href="#departments" class="dropdown-item" role="menuitem"><span class="dept-icon">&#128066;</span> ENT</a>
+              <a href="#departments" class="dropdown-item" role="menuitem"><span class="dept-icon">&#128065;&#65039;</span> Ophthalmology</a>
+              <a href="#departments" class="dropdown-item" role="menuitem"><span class="dept-icon">&#129463;</span> Dentistry</a>
+              <a href="#departments" class="dropdown-item" role="menuitem"><span class="dept-icon">&#128657;</span> Emergency &amp; Trauma</a>
+              <a href="#departments" class="dropdown-item" role="menuitem"><span class="dept-icon">&#127939;</span> Physiotherapy</a>
+            </div>
+          </div>
+        </li>
+        <li role="none"><a href="#timetable" class="nav-link" role="menuitem">Timetable</a></li>
+        <li role="none"><a href="#doctors" class="nav-link" role="menuitem">Doctors</a></li>
+        <li role="none"><a href="#about" class="nav-link" role="menuitem">About Us</a></li>
+        <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact Us</a></li>
+      </ul>
+
+      <a href="#appointment" class="btn btn-primary nav-cta" id="bookApptBtn">Book Appointment</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<div class="mobile-overlay" id="mobileOverlay"></div>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="home" aria-label="Hero section">
+  <div class="hero-bg">
+    <img src="images/hero_doctors.jpg" alt="Friendly professional doctors at MediCare Plus Hospital" class="hero-img" loading="eager" />
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="container hero-content">
+    <div class="hero-text" data-aos="fade-up">
+      <div class="hero-badge">&#127973; Premier Healthcare Institution</div>
+      <h1 class="hero-title">
+        Trusted Healthcare.<br/>
+        <span class="hero-title-accent">Compassionate Care.</span><br/>
+        Better Lives.
+      </h1>
+      <p class="hero-desc">
+        Delivering world-class medical excellence with over 25 years of trusted care. Our team of 200+ specialist doctors is dedicated to your health, wellbeing, and recovery.
+      </p>
+      <div class="hero-actions">
+        <a href="#appointment" class="btn btn-primary btn-lg" id="heroBookBtn">Book Appointment</a>
+        <a href="#departments" class="btn btn-outline-white btn-lg" id="heroExploreBtn">Explore Our Services</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">25+</span>
+          <span class="stat-label">Years of Excellence</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">200+</span>
+          <span class="stat-label">Specialist Doctors</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">50k+</span>
+          <span class="stat-label">Patients Treated</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">24/7</span>
+          <span class="stat-label">Emergency Care</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator" aria-hidden="true">
+    <div class="scroll-dot"></div>
+  </div>
+</section>
+
+<!-- ===================== DEPARTMENTS ===================== -->
+<section class="section departments-section" id="departments" aria-label="Hospital Departments">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-badge">Our Specialties</span>
+      <h2 class="section-title">World-Class Departments</h2>
+      <p class="section-desc">Comprehensive medical care across 12 specialized departments, staffed by India's finest medical professionals.</p>
+    </div>
+    <div class="dept-grid">
+      <article class="dept-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="dept-icon-wrap dept-red">&#10084;&#65039;</div>
+        <h3>Cardiology</h3>
+        <p>Advanced heart care with state-of-the-art cardiac catheterization labs and electrophysiology.</p>
+        <a href="#contact" class="dept-link">Learn More</a>
+      </article>
+      <article class="dept-card" data-aos="fade-up" data-aos-delay="50">
+        <div class="dept-icon-wrap dept-blue">&#129504;</div>
+        <h3>Neurology</h3>
+        <p>Expert neurological care for brain, spine, and nervous system disorders using cutting-edge diagnostics.</p>
+        <a href="#contact" class="dept-link">Learn More</a>
+      </article>
+      <article class="dept-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="dept-icon-wrap dept-cyan">&#129460;</div>
+        <h3>Orthopedics</h3>
+        <p>Comprehensive bone, joint, and musculoskeletal care including joint replacement and sports medicine.</p>
+        <a href="#contact" class="dept-link">Learn More</a>
+      </article>
+      <article class="dept-card" data-aos="fade-up" data-aos-delay="150">
+        <div class="dept-icon-wrap dept-green">&#128118;</div>
+        <h3>Pediatrics</h3>
+        <p>Compassionate care for infants, children, and adolescents in a child-friendly environment.</p>
+        <a href="#contact" class="dept-link">Learn More</a>
+      </article>
+      <article class="dept-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="dept-icon-wrap dept-purple">&#127807;</div>
+        <h3>Dermatology</h3>
+        <p>Advanced skin, hair, and nail treatments including cosmetic dermatology and laser therapy.</p>
+        <a href="#contact" class="dept-link">Learn More</a>
+      </article>
+      <article class="dept-card" data-aos="fade-up" data-aos-delay="250">
+        <div class="dept-icon-wrap dept-blue">&#129514;</div>
+        <h3>General Medicine</h3>
+        <p>Comprehensive primary healthcare, preventive medicine, and management of chronic conditions.</p>
+        <a href="#contact" class="dept-link">Learn More</a>
+      </article>
+      <article class="dept-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="dept-icon-wrap dept-pink">&#129340;</div>
+        <h3>Gynecology</h3>
+        <p>Complete women's healthcare from routine checkups to complex surgical procedures and obstetrics.</p>
+        <a href="#contact" class="dept-link">Learn More</a>
+      </article>
+      <article class="dept-card" data-aos="fade-up" data-aos-delay="350">
+        <div class="dept-icon-wrap dept-orange">&#128066;</div>
+        <h3>ENT</h3>
+        <p>Expert care for ear, nose, and throat conditions including hearing loss, sinusitis, and thyroid disorders.</p>
+        <a href="#contact" class="dept-link">Learn More</a>
+      </article>
+      <article class="dept-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="dept-icon-wrap dept-cyan">&#128065;&#65039;</div>
+        <h3>Ophthalmology</h3>
+        <p>Advanced eye care including LASIK, cataract surgery, retinal treatments, and glaucoma care.</p>
+        <a href="#contact" class="dept-link">Learn More</a>
+      </article>
+      <article class="dept-card" data-aos="fade-up" data-aos-delay="450">
+        <div class="dept-icon-wrap dept-teal">&#129463;</div>
+        <h3>Dentistry</h3>
+        <p>Complete dental care from preventive hygiene to cosmetic dentistry, implants, and orthodontics.</p>
+        <a href="#contact" class="dept-link">Learn More</a>
+      </article>
+      <article class="dept-card" data-aos="fade-up" data-aos-delay="500">
+        <div class="dept-icon-wrap dept-red">&#128657;</div>
+        <h3>Emergency &amp; Trauma</h3>
+        <p>24/7 emergency care with fully-equipped trauma bays, rapid response teams, and critical care units.</p>
+        <a href="#contact" class="dept-link">Learn More</a>
+      </article>
+      <article class="dept-card" data-aos="fade-up" data-aos-delay="550">
+        <div class="dept-icon-wrap dept-green">&#127939;</div>
+        <h3>Physiotherapy</h3>
+        <p>Evidence-based rehabilitation and physical therapy to restore mobility, strength, and quality of life.</p>
+        <a href="#contact" class="dept-link">Learn More</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHY CHOOSE US ===================== -->
+<section class="section why-section" id="why" aria-label="Why choose us">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-badge">Our Promise</span>
+      <h2 class="section-title">Why Choose MediCare Plus?</h2>
+      <p class="section-desc">We combine medical excellence with compassionate care to deliver outcomes that matter most.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="why-icon">&#129514;</div>
+        <h3>200+ Expert Specialists</h3>
+        <p>Board-certified doctors with international training and decades of clinical experience across all major specialties.</p>
+      </div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="why-icon">&#127973;</div>
+        <h3>Modern Facilities</h3>
+        <p>State-of-the-art medical infrastructure including advanced imaging, robotic surgery suites, and ICU care.</p>
+      </div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="why-icon">&#128657;</div>
+        <h3>24/7 Emergency Care</h3>
+        <p>Round-the-clock emergency services with rapid response trauma teams available every hour of every day.</p>
+      </div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="why-icon">&#10084;&#65039;</div>
+        <h3>Patient-Centered Care</h3>
+        <p>Every treatment plan is personalized to your unique needs, with compassion and dignity at every step.</p>
+      </div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="why-icon">&#128300;</div>
+        <h3>Advanced Technology</h3>
+        <p>AI-assisted diagnostics, robotic surgery, 3T MRI, and the latest minimally-invasive surgical techniques.</p>
+      </div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="500">
+        <div class="why-icon">&#127942;</div>
+        <h3>International Standards</h3>
+        <p>NABH accredited and JCI-certified, meeting the highest global standards of patient safety and care quality.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TIMETABLE ===================== -->
+<section class="section timetable-section" id="timetable" aria-label="Doctor Timetable">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-badge">Schedule</span>
+      <h2 class="section-title">Doctor Timetable</h2>
+      <p class="section-desc">Plan your visit with our convenient consultation schedule. All timings are in IST.</p>
+    </div>
+    <div class="timetable-filters" data-aos="fade-up" data-aos-delay="50">
+      <button class="tt-filter active" data-dept="all" id="ttFilterAll">All</button>
+      <button class="tt-filter" data-dept="Cardiology">Cardiology</button>
+      <button class="tt-filter" data-dept="Neurology">Neurology</button>
+      <button class="tt-filter" data-dept="Orthopedics">Orthopedics</button>
+      <button class="tt-filter" data-dept="Pediatrics">Pediatrics</button>
+      <button class="tt-filter" data-dept="Gynecology">Gynecology</button>
+      <button class="tt-filter" data-dept="Dermatology">Dermatology</button>
+    </div>
+    <div class="timetable-wrap" data-aos="fade-up" data-aos-delay="100">
+      <table class="timetable" id="timetableTable" aria-label="Doctor consultation schedule">
+        <thead>
+          <tr>
+            <th scope="col">Doctor</th>
+            <th scope="col">Department</th>
+            <th scope="col">Days</th>
+            <th scope="col">Morning</th>
+            <th scope="col">Evening</th>
+            <th scope="col">Status</th>
+          </tr>
+        </thead>
+        <tbody id="timetableBody">
+          <tr data-dept="Cardiology">
+            <td><div class="tt-doctor"><img src="images/doctor_male_1.jpg" alt="Dr. Arjun Kumar" class="tt-avatar" loading="lazy"/><span>Dr. Arjun Kumar</span></div></td>
+            <td><span class="tt-dept dept-tag-red">Cardiology</span></td>
+            <td>Mon – Sat</td>
+            <td>9:00 AM – 1:00 PM</td>
+            <td>4:00 PM – 7:00 PM</td>
+            <td><span class="tt-status available">Available</span></td>
+          </tr>
+          <tr data-dept="Neurology">
+            <td><div class="tt-doctor"><img src="images/doctor_female_1.jpg" alt="Dr. Priya Sharma" class="tt-avatar" loading="lazy"/><span>Dr. Priya Sharma</span></div></td>
+            <td><span class="tt-dept dept-tag-blue">Neurology</span></td>
+            <td>Mon – Fri</td>
+            <td>10:00 AM – 2:00 PM</td>
+            <td>5:00 PM – 8:00 PM</td>
+            <td><span class="tt-status available">Available</span></td>
+          </tr>
+          <tr data-dept="Orthopedics">
+            <td><div class="tt-doctor"><img src="images/doctor_male_2.jpg" alt="Dr. Robert Williams" class="tt-avatar" loading="lazy"/><span>Dr. Robert Williams</span></div></td>
+            <td><span class="tt-dept dept-tag-cyan">Orthopedics</span></td>
+            <td>Tue – Sat</td>
+            <td>8:30 AM – 12:30 PM</td>
+            <td>3:00 PM – 6:00 PM</td>
+            <td><span class="tt-status available">Available</span></td>
+          </tr>
+          <tr data-dept="Pediatrics">
+            <td><div class="tt-doctor"><img src="images/doctor_female_2.jpg" alt="Dr. Evelyn Reed" class="tt-avatar" loading="lazy"/><span>Dr. Evelyn Reed</span></div></td>
+            <td><span class="tt-dept dept-tag-green">Pediatrics</span></td>
+            <td>Mon – Sat</td>
+            <td>9:00 AM – 1:00 PM</td>
+            <td>4:00 PM – 7:00 PM</td>
+            <td><span class="tt-status available">Available</span></td>
+          </tr>
+          <tr data-dept="Cardiology">
+            <td><div class="tt-doctor"><img src="images/doctor_male_3.jpg" alt="Dr. Rohan Kapoor" class="tt-avatar" loading="lazy"/><span>Dr. Rohan Kapoor</span></div></td>
+            <td><span class="tt-dept dept-tag-red">Cardiology</span></td>
+            <td>Mon, Wed, Fri</td>
+            <td>10:00 AM – 1:00 PM</td>
+            <td>—</td>
+            <td><span class="tt-status busy">Busy Today</span></td>
+          </tr>
+          <tr data-dept="Gynecology">
+            <td><div class="tt-doctor"><img src="images/doctor_female_3.jpg" alt="Dr. Aruna Sharma" class="tt-avatar" loading="lazy"/><span>Dr. Aruna Sharma</span></div></td>
+            <td><span class="tt-dept dept-tag-pink">Gynecology</span></td>
+            <td>Mon – Sat</td>
+            <td>9:00 AM – 2:00 PM</td>
+            <td>4:00 PM – 6:00 PM</td>
+            <td><span class="tt-status available">Available</span></td>
+          </tr>
+          <tr data-dept="Neurology">
+            <td><div class="tt-doctor"><img src="images/doctor_male_4.jpg" alt="Dr. Wei Chen" class="tt-avatar" loading="lazy"/><span>Dr. Wei Chen</span></div></td>
+            <td><span class="tt-dept dept-tag-blue">Neurology</span></td>
+            <td>Tue – Sat</td>
+            <td>8:00 AM – 12:00 PM</td>
+            <td>3:00 PM – 7:00 PM</td>
+            <td><span class="tt-status available">Available</span></td>
+          </tr>
+          <tr data-dept="Dermatology">
+            <td><div class="tt-doctor"><img src="images/doctor_female_4.jpg" alt="Dr. Emily Thompson" class="tt-avatar" loading="lazy"/><span>Dr. Emily Thompson</span></div></td>
+            <td><span class="tt-dept dept-tag-purple">Dermatology</span></td>
+            <td>Mon – Fri</td>
+            <td>10:00 AM – 1:00 PM</td>
+            <td>4:00 PM – 7:00 PM</td>
+            <td><span class="tt-status available">Available</span></td>
+          </tr>
+          <tr data-dept="Orthopedics">
+            <td><div class="tt-doctor"><img src="images/doctor_male_5.jpg" alt="Dr. Rajesh Kumar" class="tt-avatar" loading="lazy"/><span>Dr. Rajesh Kumar</span></div></td>
+            <td><span class="tt-dept dept-tag-cyan">Orthopedics</span></td>
+            <td>Mon – Sat</td>
+            <td>9:00 AM – 1:00 PM</td>
+            <td>5:00 PM – 8:00 PM</td>
+            <td><span class="tt-status available">Available</span></td>
+          </tr>
+          <tr data-dept="Pediatrics">
+            <td><div class="tt-doctor"><img src="images/doctor_female_5.jpg" alt="Dr. Layla Mansoor" class="tt-avatar" loading="lazy"/><span>Dr. Layla Mansoor</span></div></td>
+            <td><span class="tt-dept dept-tag-green">Pediatrics</span></td>
+            <td>Mon – Fri</td>
+            <td>9:00 AM – 1:00 PM</td>
+            <td>3:00 PM – 6:00 PM</td>
+            <td><span class="tt-status busy">Busy Today</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="timetable-note" data-aos="fade-up">
+      <p>Schedule is indicative only. Please confirm availability by calling <strong>+91 123 456 7890</strong> or booking online.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DOCTORS ===================== -->
+<section class="section doctors-section" id="doctors" aria-label="Our Doctors">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-badge">Meet Our Team</span>
+      <h2 class="section-title">Our Expert Doctors</h2>
+      <p class="section-desc">Our team of highly qualified specialists brings global expertise and local compassion to every patient encounter.</p>
+    </div>
+    <div class="doctor-filters" data-aos="fade-up" data-aos-delay="50">
+      <button class="doc-filter active" data-filter="all" id="docFilterAll">All Doctors</button>
+      <button class="doc-filter" data-filter="Cardiology">Cardiology</button>
+      <button class="doc-filter" data-filter="Neurology">Neurology</button>
+      <button class="doc-filter" data-filter="Orthopedics">Orthopedics</button>
+      <button class="doc-filter" data-filter="Pediatrics">Pediatrics</button>
+      <button class="doc-filter" data-filter="Gynecology">Gynecology</button>
+      <button class="doc-filter" data-filter="Dermatology">Dermatology</button>
+    </div>
+  </div>
+  <div class="carousel-container" id="carouselContainer" aria-label="Doctors carousel">
+    <div class="carousel-track" id="carouselTrack"></div>
+  </div>
+</section>
+
+<!-- ===================== REVIEWS ===================== -->
+<section class="section reviews-section" id="reviews" aria-label="Patient Reviews">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-badge">Patient Testimonials</span>
+      <h2 class="section-title">What Our Patients Say</h2>
+      <div class="overall-rating">
+        <div class="rating-stars" aria-label="4.8 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <div class="rating-score">4.8 <span>/ 5.0</span></div>
+        <div class="rating-count">Based on 2,400+ patient reviews</div>
+      </div>
+      <p class="reviews-disclaimer">These are sample patient testimonials. Live Google Reviews integration can be configured using the Google Places API.</p>
+    </div>
+    <div class="reviews-grid">
+      <article class="review-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:var(--primary)">RP</div>
+          <div class="reviewer-info">
+            <div class="reviewer-name">Ravi Prakash</div>
+            <div class="review-date">August 2024</div>
+          </div>
+          <div class="google-badge" aria-label="Google Review">G</div>
+        </div>
+        <div class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"Exceptional care from Dr. Arjun Kumar. The cardiology department is world-class. My bypass surgery went smoothly and the recovery support was outstanding. I couldn't be more grateful."</p>
+      </article>
+      <article class="review-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:#E53935">SM</div>
+          <div class="reviewer-info">
+            <div class="reviewer-name">Sunita Mehta</div>
+            <div class="review-date">July 2024</div>
+          </div>
+          <div class="google-badge" aria-label="Google Review">G</div>
+        </div>
+        <div class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"Dr. Priya Sharma is wonderful with children. My son was anxious about his treatment but she made him feel at ease. The pediatric ward is child-friendly and the staff are angels."</p>
+      </article>
+      <article class="review-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:#00BCD4">AK</div>
+          <div class="reviewer-info">
+            <div class="reviewer-name">Amit Krishnan</div>
+            <div class="review-date">June 2024</div>
+          </div>
+          <div class="google-badge" aria-label="Google Review">G</div>
+        </div>
+        <div class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"Had a knee replacement surgery by Dr. Robert Williams. The pre-surgery consultation was thorough, the procedure was flawless, and the physiotherapy team got me walking within days. Truly world-class."</p>
+      </article>
+      <article class="review-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:#27AE60">PD</div>
+          <div class="reviewer-info">
+            <div class="reviewer-name">Pooja Desai</div>
+            <div class="review-date">May 2024</div>
+          </div>
+          <div class="google-badge" aria-label="Google Review">G</div>
+        </div>
+        <div class="review-stars" aria-label="4 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+        <p class="review-text">"The emergency department handled my father's stroke with incredible speed and professionalism. Every minute counted and they acted decisively. The neurology follow-up care has been exceptional."</p>
+      </article>
+      <article class="review-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:#9C27B0">VR</div>
+          <div class="reviewer-info">
+            <div class="reviewer-name">Vikram Rao</div>
+            <div class="review-date">April 2024</div>
+          </div>
+          <div class="google-badge" aria-label="Google Review">G</div>
+        </div>
+        <div class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"Clean, modern facilities and incredibly attentive nursing staff. Dr. Emily Thompson in dermatology resolved a stubborn skin condition I had for years in just 2 visits!"</p>
+      </article>
+      <article class="review-card" data-aos="fade-up" data-aos-delay="500">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:#FF5722">LM</div>
+          <div class="reviewer-info">
+            <div class="reviewer-name">Lakshmi Murthy</div>
+            <div class="review-date">March 2024</div>
+          </div>
+          <div class="google-badge" aria-label="Google Review">G</div>
+        </div>
+        <div class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"Dr. Aruna Sharma guided me through a high-risk pregnancy with skill and compassion. My delivery was safe and my baby is healthy. This hospital gave us the best gift — a healthy family."</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== APPOINTMENT CTA ===================== -->
+<section class="cta-section" id="cta" aria-label="Emergency and appointment call to action">
+  <div class="container cta-inner">
+    <div class="cta-content" data-aos="fade-right">
+      <h2>Need Medical Assistance?</h2>
+      <p>Our team of specialists is ready to help you. Book an appointment or reach us immediately in an emergency.</p>
+    </div>
+    <div class="cta-actions" data-aos="fade-left">
+      <a href="tel:+911234567890" class="btn btn-white btn-lg" id="ctaEmergencyBtn">Emergency: +91 123 456 7890</a>
+      <a href="#appointment" class="btn btn-primary-light btn-lg" id="ctaBookBtn">Book Appointment</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== APPOINTMENT FORM ===================== -->
+<section class="section appt-section" id="appointment" aria-label="Book Appointment">
+  <div class="container">
+    <div class="appt-grid">
+      <div class="appt-info" data-aos="fade-right">
+        <span class="section-badge">Schedule a Visit</span>
+        <h2 class="section-title">Book an Appointment</h2>
+        <p>Submit your appointment request below. Our team will confirm your booking within 24 hours via phone or email.</p>
+        <div class="appt-features">
+          <div class="appt-feature">&#10003; Same-day confirmation</div>
+          <div class="appt-feature">&#10003; No waiting fees</div>
+          <div class="appt-feature">&#10003; Flexible scheduling</div>
+          <div class="appt-feature">&#10003; Online follow-ups available</div>
+        </div>
+        <div class="appt-emergency">
+          <strong>Medical Emergency?</strong><br/>
+          Do not use this form. Call us immediately at<br/>
+          <a href="tel:+911234567890" class="emergency-link">+91 123 456 7890</a>
+        </div>
+      </div>
+      <div class="appt-form-wrap" data-aos="fade-left">
+        <form class="appt-form" id="appointmentForm" novalidate aria-label="Appointment request form">
+          <div class="form-notice">
+            This is an <strong>appointment request</strong>. Your booking will be confirmed after review by our team.
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="appt-name">Full Name *</label>
+              <input type="text" id="appt-name" name="name" placeholder="Your full name" required autocomplete="name" />
+              <span class="form-error" id="nameError" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="appt-phone">Phone Number *</label>
+              <input type="tel" id="appt-phone" name="phone" placeholder="+91 XXXXX XXXXX" required autocomplete="tel" />
+              <span class="form-error" id="phoneError" role="alert"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="appt-email">Email Address</label>
+              <input type="email" id="appt-email" name="email" placeholder="you@email.com" autocomplete="email" />
+              <span class="form-error" id="emailError" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="appt-dept">Department *</label>
+              <select id="appt-dept" name="department" required>
+                <option value="">Select Department</option>
+                <option>Cardiology</option>
+                <option>Neurology</option>
+                <option>Orthopedics</option>
+                <option>Pediatrics</option>
+                <option>Dermatology</option>
+                <option>General Medicine</option>
+                <option>Gynecology</option>
+                <option>ENT</option>
+                <option>Ophthalmology</option>
+                <option>Dentistry</option>
+                <option>Emergency &amp; Trauma</option>
+                <option>Physiotherapy</option>
+              </select>
+              <span class="form-error" id="deptError" role="alert"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="appt-doctor">Preferred Doctor</label>
+              <select id="appt-doctor" name="doctor">
+                <option value="">Any Available Doctor</option>
+                <option>Dr. Arjun Kumar – Cardiology</option>
+                <option>Dr. Priya Sharma – Neurology</option>
+                <option>Dr. Robert Williams – Orthopedics</option>
+                <option>Dr. Evelyn Reed – Pediatrics</option>
+                <option>Dr. Rohan Kapoor – Cardiology</option>
+                <option>Dr. Aruna Sharma – Gynecology</option>
+                <option>Dr. Wei Chen – Neurology</option>
+                <option>Dr. Emily Thompson – Dermatology</option>
+                <option>Dr. Rajesh Kumar – Orthopedics</option>
+                <option>Dr. Layla Mansoor – Pediatrics</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="appt-date">Preferred Date *</label>
+              <input type="date" id="appt-date" name="date" required />
+              <span class="form-error" id="dateError" role="alert"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="appt-message">Reason for Visit / Symptoms</label>
+            <textarea id="appt-message" name="message" rows="3" placeholder="Briefly describe your symptoms or reason for the visit..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" id="apptSubmitBtn">Request Appointment</button>
+        </form>
+        <div class="form-success" id="formSuccess" role="alert" aria-live="polite" style="display:none">
+          <div class="success-icon">&#10003;</div>
+          <h3>Request Received!</h3>
+          <p>Thank you! Your appointment request has been submitted. Our team will contact you within 24 hours to confirm your booking.</p>
+          <button class="btn btn-primary" id="formSuccessClose">Book Another Appointment</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section class="section about-section" id="about" aria-label="About Us">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-col" data-aos="fade-right">
+        <div class="about-img-stack">
+          <img src="images/hero_doctors.jpg" alt="MediCare Plus Hospital medical team" class="about-img-main" loading="lazy" />
+          <div class="about-badge-card">
+            <span class="about-badge-num">25+</span>
+            <span class="about-badge-txt">Years of Healthcare Excellence</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-content" data-aos="fade-left">
+        <span class="section-badge">About Us</span>
+        <h2 class="section-title">Healing with Heart &amp; Science Since 1999</h2>
+        <p>MediCare Plus Hospital was founded in 1999 with a singular vision: to bring world-class medical care within reach of every patient, regardless of background. Over the past 25 years, we have grown into one of the region's most trusted healthcare institutions.</p>
+        <p>Our 500-bed facility is staffed by over 200 specialist doctors, 800 nursing professionals, and 300 support staff — all united by a commitment to clinical excellence and human compassion.</p>
+        <div class="about-values">
+          <div class="value-item">
+            <div class="value-icon">&#127919;</div>
+            <div>
+              <strong>Our Mission</strong>
+              <p>To deliver exceptional, compassionate healthcare that improves the quality of life for every patient we serve.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">&#128301;</div>
+            <div>
+              <strong>Our Vision</strong>
+              <p>To be the most trusted healthcare partner in the region, setting the benchmark for clinical excellence and patient experience.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">&#127942;</div>
+            <div>
+              <strong>Accreditations</strong>
+              <p>NABH Accredited | JCI Certified | ISO 9001:2015 | National Hospital of Excellence Award 2023</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="section contact-section" id="contact" aria-label="Contact Us">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-badge">Get in Touch</span>
+      <h2 class="section-title">Contact Us</h2>
+      <p class="section-desc">Reach out for appointments, queries, or feedback. We're always here to help.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-form-wrap" data-aos="fade-right">
+        <form class="contact-form" id="contactForm" novalidate aria-label="Contact form">
+          <div class="form-group">
+            <label for="contact-name">Name *</label>
+            <input type="text" id="contact-name" name="name" placeholder="Your full name" required autocomplete="name" />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact-phone">Phone *</label>
+              <input type="tel" id="contact-phone" name="phone" placeholder="+91 XXXXX XXXXX" required autocomplete="tel" />
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email *</label>
+              <input type="email" id="contact-email" name="email" placeholder="you@email.com" required autocomplete="email" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="contact-message">Message *</label>
+            <textarea id="contact-message" name="message" rows="4" placeholder="How can we help you?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" id="contactSubmitBtn">Send Message</button>
+        </form>
+        <div class="form-success" id="contactSuccess" role="alert" aria-live="polite" style="display:none">
+          <div class="success-icon">&#10003;</div>
+          <h3>Message Sent!</h3>
+          <p>Thank you for reaching out. Our team will respond within 24 hours.</p>
+          <button class="btn btn-primary" id="contactSuccessClose">Send Another Message</button>
+        </div>
+      </div>
+      <div class="contact-info-col" data-aos="fade-left">
+        <div class="contact-info-cards">
+          <div class="contact-info-card">
+            <span class="ci-icon">&#128205;</span>
+            <div>
+              <strong>Address</strong>
+              <p>MediCare Plus Hospital, 42 Healthcare Avenue, Medical District, Mumbai – 400001, Maharashtra, India</p>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <span class="ci-icon">&#128222;</span>
+            <div>
+              <strong>Phone</strong>
+              <p><a href="tel:+911234567890">+91 123 456 7890</a> (General)<br/><a href="tel:+911234567891" class="emergency-red">+91 123 456 7891</a> (Emergency)</p>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <span class="ci-icon">&#9993;&#65039;</span>
+            <div>
+              <strong>Email</strong>
+              <p><a href="mailto:info@medicareplus.com">info@medicareplus.com</a></p>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <span class="ci-icon">&#128336;</span>
+            <div>
+              <strong>Working Hours</strong>
+              <p>Mon – Sat: 8:00 AM – 8:00 PM<br/>Sunday: 9:00 AM – 2:00 PM<br/><span class="emergency-red">Emergency: 24/7/365</span></p>
+            </div>
+          </div>
+        </div>
+        <div class="map-wrap">
+          <iframe
+            title="MediCare Plus Hospital Location"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241317.1160989418!2d72.74109!3d19.08205!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c6306644edc1%3A0x5da4ed8f8d648c69!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1000000000000!5m2!1sen!2sin"
+            width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" aria-label="Map showing hospital location in Mumbai">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer" role="contentinfo">
+  <div class="footer-main">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo footer-logo-link" aria-label="MediCare Plus Home">
+          <img src="images/logo.png" alt="MediCare Plus Hospital" class="logo-img" width="48" height="48" loading="lazy" />
+          <div class="logo-text">
+            <span class="logo-name" style="color:#fff">MediCare<span class="logo-plus">+</span></span>
+            <span class="logo-tagline" style="color:rgba(255,255,255,.6)">Hospital &amp; Research Centre</span>
+          </div>
+        </a>
+        <p class="footer-desc">Trusted healthcare for 25+ years. Our mission is to deliver world-class medical care with compassion, dignity, and clinical excellence.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook" class="social-btn">f</a>
+          <a href="#" aria-label="Twitter / X" class="social-btn">X</a>
+          <a href="#" aria-label="Instagram" class="social-btn">in</a>
+          <a href="#" aria-label="YouTube" class="social-btn">YT</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#departments">Departments</a></li>
+          <li><a href="#timetable">Timetable</a></li>
+          <li><a href="#doctors">Our Doctors</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#appointment">Book Appointment</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Departments</h4>
+        <ul class="footer-links">
+          <li><a href="#departments">Cardiology</a></li>
+          <li><a href="#departments">Neurology</a></li>
+          <li><a href="#departments">Orthopedics</a></li>
+          <li><a href="#departments">Pediatrics</a></li>
+          <li><a href="#departments">Dermatology</a></li>
+          <li><a href="#departments">Gynecology</a></li>
+          <li><a href="#departments">Emergency &amp; Trauma</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Contact Information</h4>
+        <ul class="footer-contact-list">
+          <li>42 Healthcare Avenue, Medical District, Mumbai – 400001</li>
+          <li><a href="tel:+911234567890">+91 123 456 7890</a> (General)</li>
+          <li><a href="tel:+911234567891" class="emergency-red">+91 123 456 7891</a> (Emergency)</li>
+          <li><a href="mailto:info@medicareplus.com">info@medicareplus.com</a></li>
+          <li>Mon–Sat: 8 AM – 8 PM</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>&copy; 2024 MediCare Plus Hospital &amp; Research Centre. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Disclaimer</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">&#8679;</button>
+
+<script src="script.js"></script>
+</body>
+</html>
